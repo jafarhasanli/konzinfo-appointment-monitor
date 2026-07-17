@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime state
+browser_data/
+screenshots/
+monitor.log
+*.log
+
+# Local captured pages / fixtures that may contain personal data
+available_dates.html
+konzinfo_*.html
+*.har
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
